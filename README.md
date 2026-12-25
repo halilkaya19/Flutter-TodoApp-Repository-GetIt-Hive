@@ -11,7 +11,7 @@ paketi kullanılmadan, temel katmanlı mimari yapısını göstermek amacıyla o
 - Standartlaştırılmış temel hata yönetimi (`Failure` / `CacheFailure`)
 
 ## Demo
-![Flutter TodoApp Demo](docs/github_gif)
+![Flutter TodoApp Demo](github_gif_final.gif)
 
 ## Kullanılan Teknolojiler ve Paketler
 - [Flutter](https://flutter.dev/)
