@@ -10,6 +10,9 @@ paketi kullanılmadan, temel katmanlı mimari yapısını göstermek amacıyla o
 - **LocalStorage** soyutlaması ve ince **Repository** katmanı
 - Standartlaştırılmış temel hata yönetimi (`Failure` / `CacheFailure`)
 
+## Demo
+![Flutter TodoApp Demo](docs/github_gif)
+
 ## Kullanılan Teknolojiler ve Paketler
 - [Flutter](https://flutter.dev/)
 - [hive_ce / hive_ce_flutter](https://pub.dev/packages/hive_ce_flutter)
